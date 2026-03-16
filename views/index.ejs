@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Thread Posts</title>
+  <link rel="stylesheet" href="/style.css">
+ 
+</head>
+<body>
+  <header>
+    <h1>Threads</h1>
+    <a href="/posts/new" class="new-post-btn">New Post</a>
+  </header>
+
+  <% for (let post of posts) { %>
+    <div class="post-card">
+      <h3 class="user">@<%= post.username %></h3>
+      <h4 class="content"><%= post.content %></h4>
+      
+      <div class="actions">
+        <button class="action-btn">
+          <i class="far fa-heart"></i> Like
+        </button>
+        
+        <button class="action-btn">
+          <i class="far fa-share-from-square"></i> Share
+        </button>
+        
+        <a href="/posts/<%= post.id %>" class="action-link">
+          <i class="far fa-comment"></i> Details
+        </a>
+        
+        <a href="/posts/<%=post.id %>/edit" class="action-link">
+          <i class="far fa-pen-to-square"></i> Edit
+        </a>
+        
+        <form method="post" action="/posts/<%=post.id %>?_method=DELETE" class="delete-form">
+          <button class="delete-btn">
+            <i class="far fa-trash-can"></i> Delete
+          </button>
+        </form>
+      </div>
+    </div>
+  <% } %>
+</body>
+</html>

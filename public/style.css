@@ -1,0 +1,112 @@
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+      
+    body {
+      background-color: #000;
+      color: #f1f1f1;
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 0;
+      border-bottom: 1px solid #222;
+      margin-bottom: 20px;
+    }
+    
+    h1 {
+      font-size: 24px;
+      font-weight: 700;
+    }
+    
+    .new-post-btn {
+      background-color: #1a8cd8;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 20px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+    }
+    
+    .post-card {
+      background-color: #121212;
+      border-radius: 16px;
+      padding: 16px;
+      margin-bottom: 20px;
+      border: 1px solid #222;
+    }
+    
+    .user {
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: #1a8cd8;
+    }
+    
+    .content {
+      font-size: 16px;
+      line-height: 1.5;
+      margin-bottom: 15px;
+    }
+    
+    .actions {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      padding-top: 10px;
+      border-top: 1px solid #222;
+    }
+    
+    .action-btn {
+      background: none;
+      border: none;
+      color: #71767b;
+      cursor: pointer;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    
+    .action-btn:hover {
+      color: #1a8cd8;
+    }
+    
+    .action-link {
+      color: #71767b;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    
+    .action-link:hover {
+      color: #1a8cd8;
+      text-decoration: underline;
+    }
+    
+    .delete-form {
+      display: inline;
+    }
+    
+    .delete-btn {
+      background: none;
+      border: none;
+      color: #f4212e;
+      cursor: pointer;
+      font-size: 14px;
+      padding: 0;
+    }
+    
+    .delete-btn:hover {
+      text-decoration: underline;
+    }
+  
